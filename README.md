@@ -1,18 +1,27 @@
-# GitHub Repository Bootstrap
+# HealthClaimSignal
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Health-product trust intelligence that monitors public evidence, product claims, reviews, reputation, and safety signals while distinguishing verified evidence from sentiment and unsupported assertions.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+People and organizations evaluating health products may encounter marketing claims, consumer reviews, reputation signals, and public safety information that vary in quality and evidentiary value. HealthClaimSignal is intended to organize this information with source context so that users can understand what is supported, what is opinion, and what remains unverified.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Monitoring public information about health products, including claims, reviews, reputation, and safety signals.
+- Separating product statements from supporting evidence and public sentiment.
+- Preserving source provenance, dates, context, and limitations.
+- Highlighting conflicting, missing, or unsupported information for further review.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of clinical efficacy, product safety, regulatory approval, certification, or verified health benefits. The product is not medical advice, diagnosis, or treatment guidance.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not HealthClaimSignal product capabilities.
 
 ## Why this exists
 
